@@ -1,6 +1,8 @@
 
 #!/usr/bin/env python3
 
+from pathlib import Path
+
 import cv2
 import rclpy
 
@@ -24,7 +26,8 @@ class KinectSegmentationNode(Node):
 
         # ROS 2 parameters
         self.declare_parameter(
-            'model_path', '/home/amp_b/models/best.pt'
+            'model_path',
+            str(Path(__file__).resolve().parent.parent / 'weights' / 'best.pt')
         )
         self.declare_parameter(
             'image_topic', '/k4a/rgb/image_raw'
