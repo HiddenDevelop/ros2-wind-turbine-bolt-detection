@@ -311,7 +311,7 @@ class YoloDepthLocalization(Node):
     def detect_bolts(self, rgb, depth):
         h, w = depth.shape
         detections = []
-        result = self.model.predict(rgb, conf=0.3, verbose=False)[0]
+        result = self.model.predict(rgb, conf=0.6, verbose=False)[0]
         for box in result.boxes:
             x1, y1, x2, y2 = map(int, box.xyxy[0])
             bounds = max(0, x1), max(0, y1), min(w, x2), min(h, y2)
