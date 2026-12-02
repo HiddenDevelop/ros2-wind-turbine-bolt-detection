@@ -219,6 +219,7 @@ class YoloDepthLocalization(Node):
 
     def reset_bolt_reference(self):
         self.bolt_object_points = None
+        self.bolt_outline_order = None
         self.prev_gray = None
         self.prev_bolt_pixels = None
         self.bolt_T_C_A = None
@@ -255,6 +256,9 @@ class YoloDepthLocalization(Node):
             [obs["point_aruco_m"] for obs in observations], dtype=np.float64,
         )
         self.prev_bolt_pixels = pixels.reshape(4, 1, 2)
+        # Only the overlay uses perimeter order. LK and PnP retain bolt IDs.
+        offsets = pixels - pixels.mean(axis=0)
+        self.bolt_outline_order = np.argsort(np.arctan2(offsets[:, 1], offsets[:, 0]))
         self.prev_gray = gray
         # Seed the first iterative solve with the capture pose. All later
         # solves use only the last accepted bolt pose as their initial guess.
@@ -328,6 +332,34 @@ class YoloDepthLocalization(Node):
         q.w = float(np.cos(angle / 2))
         self.bolt_pose_pub.publish(msg)
 
+    def draw_bolt_outline(self, display):
+        pixels = self.prev_bolt_pixels.reshape(4, 2)
+        perimeter = pixels[self.bolt_outline_order]
+        h, w = display.shape[:2]
+        radius = int(np.clip(round(min(h, w) * 0.018), 12, 30))
+        yellow, black = (0, 255, 255), (0, 0, 0)
+        # Stop each edge at the ring so the face and red YOLO dot stay visible.
+        for start, end in zip(perimeter, np.roll(perimeter, -1, axis=0)):
+            segment = end - start
+            length = np.linalg.norm(segment)
+            if length > 2 * radius:
+                inset = segment * (radius / length)
+                a = tuple(np.rint(start + inset).astype(int))
+                b = tuple(np.rint(end - inset).astype(int))
+                cv.line(display, a, b, black, 5, cv.LINE_AA)
+                cv.line(display, a, b, yellow, 2, cv.LINE_AA)
+        scale = radius / 17
+        for i, xy in enumerate(pixels):
+            u, v = np.rint(xy).astype(int)
+            cv.circle(display, (u, v), radius, black, 7, cv.LINE_AA)
+            cv.circle(display, (u, v), radius, yellow, 3, cv.LINE_AA)
+            label = f'B{i}'
+            (tw, th), baseline = cv.getTextSize(label, cv.FONT_HERSHEY_SIMPLEX, scale, 2)
+            x = max(2, min(u + radius + 4, w - tw - 4))
+            y = max(th + 3, min(v - radius, h - baseline - 3))
+            cv.putText(display, label, (x, y), cv.FONT_HERSHEY_SIMPLEX, scale, black, 5, cv.LINE_AA)
+            cv.putText(display, label, (x, y), cv.FONT_HERSHEY_SIMPLEX, scale, yellow, 2, cv.LINE_AA)
+
     def show_bolt_test(self, raw_rgb, display, observations, T_A_C, header):
         gray = cv.cvtColor(raw_rgb, cv.COLOR_BGR2GRAY)
         if self.bolt_object_points is None:
@@ -348,7 +380,7 @@ class YoloDepthLocalization(Node):
                 self.prev_gray, self.prev_bolt_pixels = gray, pixels
                 self.bolt_T_C_A = pose
                 self.publish_bolt_pose(header)
-                self.bolt_status = f'Bolt PnP {rmse:.2f} px'
+                self.bolt_status = f'4-bolt PnP ACTIVE | RMSE {rmse:.2f} px'
                 if T_A_C is not None:
                     delta = T_A_C @ pose
                     angle, _ = cv.Rodrigues(delta[:3, :3])
@@ -361,11 +393,9 @@ class YoloDepthLocalization(Node):
                     self.last_bolt_log = now
 
         if self.prev_bolt_pixels is not None:
-            for i, xy in enumerate(self.prev_bolt_pixels.reshape(4, 2)):
-                u, v = np.rint(xy).astype(int)
-                cv.circle(display, (u, v), 7, (0, 255, 255), 2)
-                cv.putText(display, f'B{i}', (u + 8, v + 12), cv.FONT_HERSHEY_SIMPLEX,
-                           0.5, (0, 255, 255), 2)
+            self.draw_bolt_outline(display)
+        cv.putText(display, self.bolt_status, (10, display.shape[0] - 15),
+                   cv.FONT_HERSHEY_SIMPLEX, 0.55, (0, 0, 0), 5, cv.LINE_AA)
         cv.putText(display, self.bolt_status, (10, display.shape[0] - 15),
                    cv.FONT_HERSHEY_SIMPLEX, 0.55, (0, 255, 255), 2)
         cv.imshow('YOLO 3D Target Localization', display)
@@ -507,3 +537,4 @@ def main(args=None):
 
 if __name__ == '__main__':
     main()
+
