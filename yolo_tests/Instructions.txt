@@ -23,3 +23,19 @@ python kinect_hexcap_locator_node_v2.py --ros-args \
     -p erode_px:=2 \
     -p log_every_n:=10 \
     -p diagnostics_jsonl:=verification.jsonl
+
+python3 kinect_hexcap_locator_node_v3.py --ros-args \
+    -p aruco_id:=0 \
+    -p aruco_size_mm:=150.0 \
+    -p aruco_dictionary:=DICT_5X5_50 \
+    -p world_frame:=board_world \
+    -p output_point:=base \
+    -p across_flats_mm:=65.0 \
+    -p cap_height_mm:=25.0 \
+    -p calibration_mode:=pnp \
+    -p center_method:=rgb_plane \
+    -p use_global_plane:=true \
+    -p depth_frames:=1 \
+    -p erode_px:=2 \
+    -p log_every_n:=10 \
+    -p diagnostics_jsonl:=verification_v3.jsonl
