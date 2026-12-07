@@ -1,0 +1,82 @@
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 41, in <module>
+    from cv_bridge import CvBridge
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/cv_bridge/__init__.py", line 6, in <module>
+    from cv_bridge.boost.cv_bridge_boost import cvtColorForDisplay, getCvType
+Traceback (most recent call last):
+  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/.venv/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+[INFO] [1796228016.469255916] [kinect_hexcap_locator_node]: Loading YOLO model: /home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/weights/best.pt
+Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+[INFO] [1796228016.619668503] [kinect_hexcap_locator_node]: RGB: /k4a/rgb/image_raw | depth: /k4a/depth_to_rgb/image_raw | info: /k4a/rgb/camera_info
+[INFO] [1796228016.620094580] [kinect_hexcap_locator_node]: Cap spec: 30.0 mm across flats, 25.0 mm tall
+[INFO] [1796228016.623901493] [kinect_hexcap_locator_node]: Building ray map 2048x1536 (rational_polynomial, 8 coeffs)
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 514, in <module>
+    main()
+  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 504, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 916, in _spin_once_impl
+    handler()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 270, in __call__
+    self._execute_coroutine_step(self._handler)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 355, in process_frame
+    frame = self.bridge.imgmsg_to_cv2(rgb_msg, desired_encoding='bgr8')
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/cv_bridge/core.py", line 194, in imgmsg_to_cv2
+    res = cvtColor2(im, img_msg.encoding, desired_encoding)
+Traceback (most recent call last):
+  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/.venv/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+Killed
+
