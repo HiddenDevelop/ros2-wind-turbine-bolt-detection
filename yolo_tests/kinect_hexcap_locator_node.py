@@ -133,7 +133,7 @@ def fit_hex_cap(P_cap, n, p0, across_flats, cap_height, prm):
     c, th = best.x[:2], best.x[2]
     cost = float(np.sum(resid(best.x) ** 2))
     cost_rot = float(np.sum(resid(np.r_[c, th + np.pi / 6]) ** 2))
-    sd_side = hex_sd(uv_side, c, th, a) if len(sd_side) else np.zeros(0)
+    sd_side = hex_sd(uv_side, c, th, a) if len(uv_side) else np.zeros(0)
     base = p0 + c[0] * e1 + c[1] * e2
     return dict(base_center=base, top_center=base + H * n, axis=n,
                 flat_dir=np.cos(th) * e1 + np.sin(th) * e2,
@@ -241,7 +241,7 @@ class KinectHexCapLocatorNode(Node):
     def __init__(self):
         super().__init__('kinect_hexcap_locator_node')
         defaults = dict(model_path=str(Path(__file__).resolve().parent.parent / 'weights' / 'best.pt'),
-                        image_topic='/k4a/rgb/image_raw', confidence=0.5, image_size=640,
+                        image_topic='/k4a/rgb/image_raw', confidence=0.3, image_size=640,
                         inference_fps=30., device='cuda:0', depth_topic='/k4a/depth_to_rgb/image_raw',
                         camera_info_topic='/k4a/rgb/camera_info', across_flats_mm=65., cap_height_mm=25.,
                         output_point='top', depth_frames=1, sync_slop_s=0.02, show_window=True,

@@ -1,82 +1,31 @@
-A module that was compiled using NumPy 1.x cannot be run in
-NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
-versions of NumPy, modules must be compiled with NumPy 2.0.
-Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
-
-If you are a user of the module, the easiest solution will be to
-downgrade to 'numpy<2' or try to upgrade the affected module.
-We expect that some modules will need time to support NumPy 2.
-
-Traceback (most recent call last):  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 41, in <module>
-    from cv_bridge import CvBridge
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/cv_bridge/__init__.py", line 6, in <module>
-    from cv_bridge.boost.cv_bridge_boost import cvtColorForDisplay, getCvType
-Traceback (most recent call last):
-  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/.venv/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
-    raise ImportError(msg)
-ImportError: 
-A module that was compiled using NumPy 1.x cannot be run in
-NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
-versions of NumPy, modules must be compiled with NumPy 2.0.
-Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
-
-If you are a user of the module, the easiest solution will be to
-downgrade to 'numpy<2' or try to upgrade the affected module.
-We expect that some modules will need time to support NumPy 2.
-
-
-[INFO] [1796228016.469255916] [kinect_hexcap_locator_node]: Loading YOLO model: /home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/weights/best.pt
-Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
-[INFO] [1796228016.619668503] [kinect_hexcap_locator_node]: RGB: /k4a/rgb/image_raw | depth: /k4a/depth_to_rgb/image_raw | info: /k4a/rgb/camera_info
-[INFO] [1796228016.620094580] [kinect_hexcap_locator_node]: Cap spec: 30.0 mm across flats, 25.0 mm tall
-[INFO] [1796228016.623901493] [kinect_hexcap_locator_node]: Building ray map 2048x1536 (rational_polynomial, 8 coeffs)
-
-A module that was compiled using NumPy 1.x cannot be run in
-NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
-versions of NumPy, modules must be compiled with NumPy 2.0.
-Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
-
-If you are a user of the module, the easiest solution will be to
-downgrade to 'numpy<2' or try to upgrade the affected module.
-We expect that some modules will need time to support NumPy 2.
-
-Traceback (most recent call last):  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 514, in <module>
-    main()
-  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 504, in main
-    rclpy.spin(node)
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
-    executor.spin_once()
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
-    self._spin_once_impl(timeout_sec)
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 916, in _spin_once_impl
-    handler()
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 270, in __call__
-    self._execute_coroutine_step(self._handler)
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
-    result = coro.send(None)
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
-    await call_coroutine()
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
-    await await_or_execute(tmr.callback)
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
-    return callback(*args)
-  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/yolo_tests/kinect_hexcap_locator_node.py", line 355, in process_frame
-    frame = self.bridge.imgmsg_to_cv2(rgb_msg, desired_encoding='bgr8')
-  File "/opt/ros/jazzy/lib/python3.12/site-packages/cv_bridge/core.py", line 194, in imgmsg_to_cv2
-    res = cvtColor2(im, img_msg.encoding, desired_encoding)
-Traceback (most recent call last):
-  File "/home/amp_b/ros2_ws/src/ros2-wind-turbine-bolt-detection/.venv/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
-    raise ImportError(msg)
-ImportError: 
-A module that was compiled using NumPy 1.x cannot be run in
-NumPy 2.5.5 as it may crash. To support both 1.x and 2.x
-versions of NumPy, modules must be compiled with NumPy 2.0.
-Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
-
-If you are a user of the module, the easiest solution will be to
-downgrade to 'numpy<2' or try to upgrade the affected module.
-We expect that some modules will need time to support NumPy 2.
-
-
-Killed
-
+[INFO] [1796682269.204524436] [kinect_hexcap_locator_node]: caps 4/4 | YOLO 12.9 ms | geometry + ArUco 1298.3 ms | ~0.8 FPS
+[INFO] [1796682271.046189682] [kinect_hexcap_locator_node]: CAMERA FRAME: 4 bolts
+Bolt 0: X=-0.1308 Y=-0.1910 Z=0.7276 m | local yaw=41.93 deg | conf=0.881 | quality={'n_top': 4499, 'n_side': 1533, 'depth_sigma_mm': 2.4593715013527744, 'side_rms_mm': 3.112170098900146, 'top_outside_frac': 0.001555901311402534, 'height_err_mm': -5.547675703728414, 'plane_inlier_frac': 0.9804565353345841, 'plane_source': 'global', 'depth_valid_frac': 0.9224977856510186, 'depth_base_center_m': [-0.12609520043380712, -0.192789345125091, 0.7310570157522173], 'position_method': 'rgb_silhouette_depth_height', 'rgb_depth_xy_difference_mm': 6.062279973173815, 'silhouette_rms_px': 2.890427079379103, 'silhouette_span_px': 100.86192670520921, 'rgb_base_center_m': [-0.130761747770166, -0.1910173952566092, 0.7276168459752653], 'silhouette_fit_valid': True}
+Bolt 1: X=-0.1233 Y=0.2175 Z=0.7239 m | local yaw=17.50 deg | conf=0.757 | quality={'n_top': 1687, 'n_side': 923, 'depth_sigma_mm': 2.63022429649026, 'side_rms_mm': 3.057199700091882, 'top_outside_frac': 0.01066982809721399, 'height_err_mm': -10.610089638442387, 'plane_inlier_frac': 0.7250039993601024, 'plane_source': 'global', 'depth_valid_frac': 0.5416210295728368, 'depth_base_center_m': [-0.1202015699641558, 0.22196532971962815, 0.726140742118257], 'position_method': 'rgb_silhouette_depth_height', 'rgb_depth_xy_difference_mm': 5.859279632610589, 'silhouette_rms_px': 3.1952786126087904, 'silhouette_span_px': 98.26683932582318, 'rgb_base_center_m': [-0.12334642210713453, 0.21753477682929165, 0.7239472827733275], 'silhouette_fit_valid': True}
+Bolt 2: X=0.0766 Y=0.0532 Z=0.8733 m | local yaw=36.47 deg | conf=0.680 | quality={'n_top': 673, 'n_side': 1443, 'depth_sigma_mm': 3.2063537099159336, 'side_rms_mm': 5.582335111537855, 'top_outside_frac': 0.0638930163447251, 'height_err_mm': -3.9142749785095567, 'plane_inlier_frac': 0.6410284051096857, 'plane_source': 'global', 'depth_valid_frac': 0.5015170444404783, 'depth_base_center_m': [0.07814762070858422, 0.05290025768676571, 0.874445476825205], 'position_method': 'rgb_silhouette_depth_height', 'rgb_depth_xy_difference_mm': 1.8768492051620063, 'silhouette_rms_px': 2.69272064277693, 'silhouette_span_px': 78.8149837445552, 'rgb_base_center_m': [0.07664972082022269, 0.053172294893180864, 0.8733478181252032], 'silhouette_fit_valid': True}
+Bolt 3: X=0.2594 Y=-0.1058 Z=1.0100 m | local yaw=23.37 deg | conf=0.621 | quality={'n_top': 453, 'n_side': 737, 'depth_sigma_mm': 2.9354665226794907, 'side_rms_mm': 4.2107376645108685, 'top_outside_frac': 0.002207505518763797, 'height_err_mm': -4.0704484419211155, 'plane_inlier_frac': 0.3224448130662243, 'plane_source': 'global', 'depth_valid_frac': 0.5730900798175599, 'depth_base_center_m': [0.2604825988206859, -0.10231980803007087, 1.0107721284808697], 'position_method': 'rgb_silhouette_depth_height', 'rgb_depth_xy_difference_mm': 3.699896098410223, 'silhouette_rms_px': 3.1411723930520856, 'silhouette_span_px': 69.36061631201346, 'rgb_base_center_m': [0.25935856580138394, -0.10576571700811577, 1.010029503255349], 'silhouette_fit_valid': True}
+Bolt 0 <-> 1: 0.4086 m
+Bolt 0 <-> 2: 0.3520 m
+Bolt 0 <-> 3: 0.4891 m
+Bolt 1 <-> 2: 0.2989 m
+Bolt 1 <-> 3: 0.5769 m
+Bolt 2 <-> 3: 0.2781 m
+[INFO] [1796682271.048228210] [kinect_hexcap_locator_node]: WORLD FRAME: board_world | pnp | PnP RMS=0.274 px
+Calibration: hybrid_rejected | marker-plane error=24.06168584484623 mm | normal error=0.27570818517172335 deg
+Board and rejected masks: {'rejected_masks': [], 'board': {'points': 2629, 'fraction': 0.7511428571428571, 'rms_mm': 1.2213876678666897, 'normal': [0.5888653527921682, -0.017945694534959117, -0.8080318980885675]}}
+Bolt 0 base_center: X=-391.98 Y=-144.70 Z=-26.07 mm
+Bolt 0 top_center: X=-392.07 Y=-144.73 Z=-6.62 mm
+  World yaw=41.49 deg | observable=False | method=rgb_silhouette_depth_height
+  PnP-only base (mm): [    -391.98      -144.7      -26.07] | RGB/depth difference (mm): 6.062279973173815
+Bolt 1 base_center: X=-391.31 Y=-553.33 Z=-26.65 mm
+Bolt 1 top_center: X=-391.38 Y=-553.35 Z=-12.26 mm
+  World yaw=17.05 deg | observable=False | method=rgb_silhouette_depth_height
+  PnP-only base (mm): [    -391.31     -553.33      -26.65] | RGB/depth difference (mm): 5.859279632610589
+Bolt 2 base_center: X=-140.43 Y=-390.89 Z=-25.26 mm
+Bolt 2 top_center: X=-140.53 Y=-390.92 Z=-4.18 mm
+  World yaw=36.02 deg | observable=False | method=rgb_silhouette_depth_height
+  PnP-only base (mm): [    -140.43     -390.89      -25.26] | RGB/depth difference (mm): 1.8768492051620063
+Bolt 3 base_center: X=88.95 Y=-233.70 Z=-23.98 mm
+Bolt 3 top_center: X=88.86 Y=-233.73 Z=-3.05 mm
+  World yaw=22.93 deg | observable=False | method=rgb_silhouette_depth_height
+  PnP-only base (mm): [      88.95      -233.7      -23.98] | RGB/depth difference (mm): 3.699896098410223
