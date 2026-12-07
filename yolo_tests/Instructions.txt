@@ -1,0 +1,9 @@
+python3 kinect_hexcap_locator_node.py --ros-args \
+    -p aruco_id:=0 \
+    -p aruco_size_mm:=100.0 \
+    -p aruco_dictionary:=DICT_4X4_50 \
+    -p world_frame:=board_world \
+    -p output_point:=base \
+    -p depth_frames:=1
+
+-p model_path:=/path/to/weights/best.pt
