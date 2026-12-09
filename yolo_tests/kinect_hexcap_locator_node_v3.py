@@ -515,7 +515,7 @@ class KinectHexCapLocatorNode(Node):
     def __init__(self):
         super().__init__('kinect_hexcap_locator_node')
         defaults = dict(model_path=str(Path(__file__).resolve().parent.parent / 'weights' / 'best.pt'),
-                        image_topic='/k4a/rgb/image_raw', confidence=0.5, image_size=640,
+                        image_topic='/k4a/rgb/image_raw', confidence=0.15, image_size=640,
                         inference_fps=30., device='cuda:0', depth_topic='/k4a/depth_to_rgb/image_raw',
                         camera_info_topic='/k4a/rgb/camera_info', across_flats_mm=65., cap_height_mm=25.,
                         output_point='top', depth_frames=1, sync_slop_s=0.02, show_window=True,

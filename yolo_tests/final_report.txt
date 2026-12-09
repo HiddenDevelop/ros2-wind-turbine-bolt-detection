@@ -1,0 +1,83 @@
+First batch
+A (60.5, -247)
+B (-410, -152.5)
+C (-370, -409)
+D (-585, -610)
+
+
+Second batch
+[INFO] [1796833918.855385462] [kinect_hexcap_locator_node]: caps 4/4 | YOLO 12.2 ms | geometry + ArUco 1200.8 ms | ~0.8 FPS
+[INFO] [1796833920.065683912] [kinect_hexcap_locator_node]: CAMERA FRAME: 4 bolts
+Bolt 0: X=-0.1690 Y=0.1743 Z=0.9224 m | local yaw=20.79 deg | conf=0.682 | quality={'n_top': 2277, 'n_side': 616, 'depth_sigma_mm': 2.3728000711539576, 'side_rms_mm': 4.041678987336941, 'top_outside_frac': 0.0, 'height_err_mm': -10.31370255135711, 'plane_inlier_frac': 0.9030281366491345, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.9028427491903562, 'depth_base_center_m': [-0.1676250907046026, 0.18113731701325836, 0.9473947344302819], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 14.686297448642891, 'rgb_base_center_m': [-0.16896698029658389, 0.17428083588340162, 0.9224210232264903], 'silhouette_rms_px': 2.9817121689745423, 'silhouette_span_px': 74.94419027023434, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.9245655002539962, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 25.932571265717804, 'rgb_plane_minus_depth_world_mm': [-13.78683751582404, 6.573959161848978, 20.9572046013332], 'rgb_depth_xy_difference_mm': 15.273959138003194}
+Bolt 1: X=0.0202 Y=0.0105 Z=1.0351 m | local yaw=30.17 deg | conf=0.560 | quality={'n_top': 1301, 'n_side': 1100, 'depth_sigma_mm': 2.250242544867685, 'side_rms_mm': 4.839906989725156, 'top_outside_frac': 0.0, 'height_err_mm': -2.7852581097335647, 'plane_inlier_frac': 0.7875417130144605, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.8813694267515924, 'depth_base_center_m': [0.027473782598843192, 0.009585944439746995, 1.0610706976556727], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 22.214741890266435, 'rgb_base_center_m': [0.02021734134802854, 0.010486020334074012, 1.0351212944376778], 'silhouette_rms_px': 2.1139417907765212, 'silhouette_span_px': 60.987612701801595, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.8500998439269061, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 26.959925882912994, 'rgb_plane_minus_depth_world_mm': [-19.356725584031036, -1.1789920802987879, 18.72871474371034], 'rgb_depth_xy_difference_mm': 19.39259775432082}
+Bolt 2: X=0.2116 Y=0.0218 Z=1.1469 m | local yaw=34.25 deg | conf=0.356 | quality={'n_top': 269, 'n_side': 1132, 'depth_sigma_mm': 3.6802525094803316, 'side_rms_mm': 4.783299474719783, 'top_outside_frac': 0.16356877323420074, 'height_err_mm': 1.3322200156138873, 'plane_inlier_frac': 0.5491972004940304, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.6066083027393392, 'depth_base_center_m': [0.21928123447400114, 0.0189358802118493, 1.1724516118916957], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 26.33222001561389, 'rgb_base_center_m': [0.21162241126928746, 0.02180228033007181, 1.1468731637497103], 'silhouette_rms_px': 3.2103761239971487, 'silhouette_span_px': 58.7504102986901, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.7533273214652326, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 26.853879270433964, 'rgb_plane_minus_depth_world_mm': [-19.509649994140513, -3.1399771802625196, 18.183644636997464], 'rgb_depth_xy_difference_mm': 19.760716069678153}
+Bolt 3: X=0.3755 Y=-0.0100 Z=1.2431 m | local yaw=29.56 deg | conf=0.356 | quality={'n_top': 711, 'n_side': 269, 'depth_sigma_mm': 2.6497076536699122, 'side_rms_mm': 6.0103959138875265, 'top_outside_frac': 0.3037974683544304, 'height_err_mm': -12.35730188597833, 'plane_inlier_frac': 0.2313590959539905, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.6453900709219859, 'depth_base_center_m': [0.3859960453295497, -0.009449168628291406, 1.2693388328961817], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 12.642698114021671, 'rgb_base_center_m': [0.3754721289898752, -0.010008679413550289, 1.2430692573295103], 'silhouette_rms_px': 2.560476065688846, 'silhouette_span_px': 47.54340557225942, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.6752593993835374, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 28.304707521830053, 'rgb_plane_minus_depth_world_mm': [-22.344543382543282, 0.28469509788032804, 17.372299721776237], 'rgb_depth_xy_difference_mm': 22.346356979899785}
+Bolt 0 <-> 1: 0.2744 m
+Bolt 0 <-> 2: 0.4674 m
+Bolt 0 <-> 3: 0.6582 m
+Bolt 1 <-> 2: 0.2219 m
+Bolt 1 <-> 3: 0.4122 m
+Bolt 2 <-> 3: 0.1926 m
+[INFO] [1796833920.067790635] [kinect_hexcap_locator_node]: WORLD FRAME: board_world | pnp | PnP RMS=0.191 px
+Calibration: pnp_requested | marker-plane error=14.62386306940063 mm | normal error=0.5541362271285704 deg
+Marker configured=152.40 mm | depth inferred=154.4246207279103 mm | hybrid RMS=1.2083384006442643 px | hybrid shift=20.91380374124971 mm
+Board and rejected masks: {'rejected_masks': [], 'board': {'points': 2447, 'fraction': 0.6991428571428572, 'rms_mm': 1.1595721299325001, 'normal': [0.5022313077838336, -0.0018327450901529894, -0.8647313770918543]}, 'depth_rejected_masks': []}
+Bolt 0 base_center: X=-523.22 Y=-522.89 Z=-0.00 mm
+Bolt 0 top_center: X=-523.22 Y=-522.89 Z=25.00 mm
+  World yaw=21.00 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [    -523.22     -522.89          -0] | RGB/depth XY difference (mm): 15.273959138003194
+  Depth-only base (mm): [    -509.43     -529.47      -20.96] | measured depth height: 14.686297448642891 mm | Z constrained by model
+Bolt 1 base_center: X=-303.63 Y=-358.28 Z=-0.00 mm
+Bolt 1 top_center: X=-303.63 Y=-358.28 Z=25.00 mm
+  World yaw=30.38 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [    -303.63     -358.28          -0] | RGB/depth XY difference (mm): 19.39259775432082
+  Depth-only base (mm): [    -284.27      -357.1      -18.73] | measured depth height: 22.214741890266435 mm | Z constrained by model
+Bolt 2 base_center: X=-81.95 Y=-368.78 Z=-0.00 mm
+Bolt 2 top_center: X=-81.95 Y=-368.78 Z=25.00 mm
+  World yaw=34.46 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [     -81.95     -368.78          -0] | RGB/depth XY difference (mm): 19.760716069678153
+  Depth-only base (mm): [     -62.44     -365.64      -18.18] | measured depth height: 26.33222001561389 mm | Z constrained by model
+Bolt 3 base_center: X=107.94 Y=-336.26 Z=-0.00 mm
+Bolt 3 top_center: X=107.94 Y=-336.26 Z=25.00 mm
+  World yaw=29.77 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [     107.94     -336.26          -0] | RGB/depth XY difference (mm): 22.346356979899785
+  Depth-only base (mm): [     130.28     -336.55      -17.37] | measured depth height: 12.642698114021671 mm | Z constrained by model
+
+Third batch
+[INFO] [1796834209.817412320] [kinect_hexcap_locator_node]: caps 4/4 | YOLO 11.6 ms | geometry + ArUco 1665.9 ms | ~0.6 FPS
+[INFO] [1796834211.577067276] [kinect_hexcap_locator_node]: CAMERA FRAME: 4 bolts
+Bolt 0: X=-0.4473 Y=0.2115 Z=0.7591 m | local yaw=21.90 deg | conf=0.779 | quality={'n_top': 4793, 'n_side': 1664, 'depth_sigma_mm': 2.508535493224356, 'side_rms_mm': 2.8106383394496635, 'top_outside_frac': 0.0, 'height_err_mm': -7.660223178059731, 'plane_inlier_frac': 0.9619063189732691, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.923721340388007, 'depth_base_center_m': [-0.457598332341178, 0.2205571952067068, 0.7788094887516321], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 17.33977682194027, 'rgb_base_center_m': [-0.44726669428981264, 0.21147128509957405, 0.7590728929637157], 'silhouette_rms_px': 2.4700256710410553, 'silhouette_span_px': 91.79815289957446, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.9740019186011903, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 24.058880285560225, 'rgb_plane_minus_depth_world_mm': [-1.0669616040583318, 8.833612118198001, 22.353044769686505], 'rgb_depth_xy_difference_mm': 8.897814907004376}
+Bolt 1: X=-0.0761 Y=0.2058 Z=0.9760 m | local yaw=13.16 deg | conf=0.722 | quality={'n_top': 1498, 'n_side': 1590, 'depth_sigma_mm': 2.7932866990823664, 'side_rms_mm': 4.666852746987318, 'top_outside_frac': 0.0, 'height_err_mm': -1.0747596535008002, 'plane_inlier_frac': 0.6421362489486964, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.8952319863160145, 'depth_base_center_m': [-0.07301404336070584, 0.21337589994308392, 1.0025039428690836], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 23.9252403464992, 'rgb_base_center_m': [-0.07610459236540429, 0.20579088719543673, 0.9760498276111317], 'silhouette_rms_px': 3.0622164276412702, 'silhouette_span_px': 66.0000724274297, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.8806944829223419, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 27.693033882430043, 'rgb_plane_minus_depth_world_mm': [-16.039798815977687, 7.294550557934196, 21.363953560006657], 'rgb_depth_xy_difference_mm': 17.62060197323852}
+Bolt 2: X=-0.2502 Y=0.5012 Z=0.8705 m | local yaw=54.66 deg | conf=0.545 | quality={'n_top': 870, 'n_side': 1187, 'depth_sigma_mm': 2.986464857417014, 'side_rms_mm': 3.131719917409156, 'top_outside_frac': 0.0, 'height_err_mm': -7.8168279327250065, 'plane_inlier_frac': 0.6743099966341299, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.5367657516711706, 'depth_base_center_m': [-0.25343443295912, 0.5208837312460304, 0.8970894477477626], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 17.183172067274995, 'rgb_base_center_m': [-0.25016287245681407, 0.5012042005353972, 0.8705141017113944], 'silhouette_rms_px': 2.7714012533272774, 'silhouette_span_px': 85.97587306392666, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.8496980505093038, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 33.23004745804182, 'rgb_plane_minus_depth_world_mm': [-10.647604189731986, 19.369080146876613, 24.81336964917066], 'rgb_depth_xy_difference_mm': 22.1027767648621}
+Bolt 3: X=0.1393 Y=0.0527 Z=1.1039 m | local yaw=29.12 deg | conf=0.189 | quality={'n_top': 803, 'n_side': 1477, 'depth_sigma_mm': 2.3974898033034555, 'side_rms_mm': 4.918020898583765, 'top_outside_frac': 0.009962640099626401, 'height_err_mm': 6.5091030891599315, 'plane_inlier_frac': 0.5536703601108033, 'plane_source': 'pnp_board', 'depth_valid_frac': 0.8457446808510638, 'depth_base_center_m': [0.1444006762198307, 0.050566376740804005, 1.1292104122895426], 'position_method': 'rgb_plane_nominal_height', 'depth_height_mm': 31.509103089159932, 'rgb_base_center_m': [0.13932244704470154, 0.05270022858666726, 1.103921754675531], 'silhouette_rms_px': 2.263915621173298, 'silhouette_span_px': 57.859938798022085, 'silhouette_fit_valid': True, 'rgb_plane_ray_cos': 0.7892099190210946, 'base_z_constrained': True, 'top_z_constrained': True, 'height_source': 'nominal', 'rgb_plane_depth_difference_mm': 25.881613921352084, 'rgb_plane_minus_depth_world_mm': [-17.13609085876626, -2.404940072337608, 19.246521568909486], 'rgb_depth_xy_difference_mm': 17.30402689177949}
+Bolt 0 <-> 1: 0.4300 m
+Bolt 0 <-> 2: 0.3677 m
+Bolt 0 <-> 3: 0.6987 m
+Bolt 1 <-> 2: 0.3588 m
+Bolt 1 <-> 3: 0.2936 m
+Bolt 2 <-> 3: 0.6382 m
+[INFO] [1796834211.580695569] [kinect_hexcap_locator_node]: WORLD FRAME: board_world | pnp | PnP RMS=0.186 px
+Calibration: pnp_requested | marker-plane error=15.040081930524758 mm | normal error=0.574636637074012 deg
+Marker configured=152.40 mm | depth inferred=154.53749036200364 mm | hybrid RMS=1.2574166772905728 px | hybrid shift=21.521180728101793 mm
+Board and rejected masks: {'rejected_masks': [], 'board': {'points': 2413, 'fraction': 0.6894285714285714, 'rms_mm': 1.2151684719657587, 'normal': [0.5027674550401449, -0.0013429500188113874, -0.8644206630094532]}, 'depth_rejected_masks': []}
+Bolt 0 base_center: X=-845.81 Y=-560.84 Z=0.00 mm
+Bolt 0 top_center: X=-845.81 Y=-560.84 Z=25.00 mm
+  World yaw=22.09 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [    -845.81     -560.84           0] | RGB/depth XY difference (mm): 8.897814907004376
+  Depth-only base (mm): [    -844.74     -569.68      -22.35] | measured depth height: 17.33977682194027 mm | Z constrained by model
+Bolt 1 base_center: X=-415.90 Y=-553.75 Z=0.00 mm
+Bolt 1 top_center: X=-415.90 Y=-553.75 Z=25.00 mm
+  World yaw=13.34 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [     -415.9     -553.75           0] | RGB/depth XY difference (mm): 17.62060197323852
+  Depth-only base (mm): [    -399.86     -561.05      -21.36] | measured depth height: 23.9252403464992 mm | Z constrained by model
+Bolt 2 base_center: X=-618.45 Y=-849.85 Z=0.00 mm
+Bolt 2 top_center: X=-618.45 Y=-849.85 Z=25.00 mm
+  World yaw=54.85 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [    -618.45     -849.85           0] | RGB/depth XY difference (mm): 22.1027767648621
+  Depth-only base (mm): [    -607.81     -869.22      -24.81] | measured depth height: 17.183172067274995 mm | Z constrained by model
+Bolt 3 base_center: X=-165.89 Y=-399.83 Z=0.00 mm
+Bolt 3 top_center: X=-165.89 Y=-399.83 Z=25.00 mm
+  World yaw=29.31 deg | observable=False | method=rgb_plane_nominal_height
+  PnP-only base (mm): [    -165.89     -399.83           0] | RGB/depth XY difference (mm): 17.30402689177949
+  Depth-only base (mm): [    -148.75     -397.43      -19.25] | measured depth height: 31.509103089159932 mm | Z constrained by model
+
